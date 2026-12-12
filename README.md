@@ -20,6 +20,7 @@ See the [contributing](#contributing) section for details on how to add your imp
   * [Haskell](#haskell)
   * [Jai](#jai)
   * [Java](#java)
+  * [Koka](#koka)
   * [Not-Quite-C](#not-quite-c)
   * [OCaml](#ocaml)
   * [Perl](#perl)
@@ -101,6 +102,10 @@ For projects hosted elsewhere, use this format:
 * [dplassgit/adventofcompilers](https://github.com/dplassgit/adventofcompilers) - Java 21 implementation. Hand-rolled lexer (no regexp). Pretty faithful to the book, except with more meaningful names to disambiguate AST nodes from Tacky nodes from Assembly nodes. Complete through Chapter 11 (not including extra credits.)
 
 * [mikeyreilly/mcc](https://github.com/mikeyreilly/mcc) - Java implementation with heavy use of pattern matching. Aiming to do extra credit stuff after I finish Chapter 20.
+
+## Koka
+
+* [pmd3d/clodkoka](https://github.com/pmd3d/clodkoka) - Runs on MacOS with clang. No extra credit or optimizations. Partial rewrite of the Ocaml reference as a LLM exercise, so nothing added currently. Targets both x86 and ARM.
 
 ## Not-Quite-C
 
